@@ -6,21 +6,22 @@
 * Date: 2026-03-03
 * Github: https://github.com/oktatrefakt/
 * Licenc: MIT
+* ---------------------------------------
+* File: Main.java
+* Refaktorálta: Traxler Koppány
+* Csoport: II-N
+* Dátum: 2026-03-05
 */
 
-/*
-Az osztály milyen csomagba tartozik
-*/
 package com.example;
 
-//A főosztály
 public class Main {
     /* A Main a főosztály. A főosztályban a fő 
     metódus a main() metódus, aminek az args egy kötelező
     paramétere. Más nyelvekben elhagyható, itt nem. */
     public static void main(String[] args) {
         System.out.println("Ingatlan tárolása...");
-        Toga t = new Toga();
-        t.sim();
-    }//main vége
-}//Main osztály vége
+        PropertyInput input = new PropertyInput();
+        input.readData();
+    }
+}
